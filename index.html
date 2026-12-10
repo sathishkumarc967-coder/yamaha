@@ -1,0 +1,1145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yamaha Showrooms in Chennai – Dealers, Bikes & Prices</title>
+<meta name="description" content="Explore Yamaha showrooms in Chennai, dealers, popular bikes, scooters, prices, service centres and Blue Square showrooms.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --blue: #0866c6;
+    --dark: #071d36;
+    --light: #eaf4ff;
+    --text: #172b43;
+    --muted: #64748b;
+    --border: #dce8f5;
+    --shadow: 0 12px 35px rgba(7,29,54,.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7faff;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 75px 0;
+    scroll-margin-top: 85px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 42px;
+}
+
+.section-heading span {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--dark);
+    font-size: 34px;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* NAVBAR */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 18px rgba(0,0,0,.06);
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--blue);
+}
+
+.nav-links .nav-cta {
+    background: var(--blue);
+    color: white;
+    padding: 11px 17px;
+    border-radius: 7px;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #071d36, #0759a7);
+    color: white;
+    padding: 65px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: rgba(255,255,255,.13);
+    border: 1px solid rgba(255,255,255,.2);
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #d8eaff;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: white;
+    color: #064b91;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* R1 IMAGE - UPDATED */
+
+.hero-image,
+.dealer-image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #172b43;
+    padding: 0;
+}
+
+.hero-image img,
+.dealer-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+}
+
+/* INFO STRIP */
+
+.info-strip {
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.info-item strong {
+    display: block;
+    color: var(--dark);
+    font-size: 16px;
+}
+
+.info-item small {
+    color: var(--muted);
+}
+
+/* CARDS */
+
+.showroom-grid,
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 26px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.card:hover,
+.bike-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: var(--light);
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: var(--dark);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 14px;
+    margin-top: 17px;
+}
+
+/* DEALER */
+
+.dealer-section {
+    background: var(--light);
+}
+
+.dealer-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+}
+
+.dealer-content h2 {
+    font-size: 32px;
+    color: var(--dark);
+    margin: 12px 0;
+}
+
+.dealer-content p {
+    color: var(--muted);
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.dealer-label {
+    display: inline-block;
+    background: var(--light);
+    color: var(--blue);
+    padding: 6px 13px;
+    font-size: 12px;
+    font-weight: 800;
+    border-radius: 30px;
+}
+
+/* BIKES */
+
+.bike-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.bike-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.bike-symbol {
+    height: 100px;
+    background: var(--light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.bike-card h3 {
+    font-size: 18px;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.bike-card p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* PRICES */
+
+.price-section {
+    background: var(--light);
+}
+
+.price-note {
+    background: white;
+    padding: 28px;
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    max-width: 850px;
+    margin: auto;
+    box-shadow: var(--shadow);
+}
+
+.price-note h3 {
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.price-note p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* SERVICE */
+
+.service-grid .card {
+    min-height: 220px;
+}
+
+/* BLUE SQUARE */
+
+.blue-square {
+    background: linear-gradient(120deg, #071d36, #0759a7);
+    color: white;
+}
+
+.blue-square .section-heading h2 {
+    color: white;
+}
+
+.blue-square .section-heading p {
+    color: #d8eaff;
+}
+
+.blue-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.blue-card {
+    padding: 28px;
+    border-radius: 12px;
+    background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.2);
+}
+
+.blue-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.blue-card p {
+    color: #d8eaff;
+    font-size: 14px;
+}
+
+/* CTA */
+
+.cta {
+    text-align: center;
+    padding: 65px 20px;
+    background: white;
+}
+
+.cta h2 {
+    color: var(--dark);
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    color: var(--muted);
+    margin-bottom: 23px;
+}
+
+.cta .btn {
+    background: var(--blue);
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 50px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-about p {
+    color: #b8c9dc;
+    font-size: 14px;
+    margin-top: 15px;
+    max-width: 400px;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer-column a {
+    display: block;
+    color: #b8c9dc;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.15);
+    padding-top: 20px;
+    text-align: center;
+    color: #b8c9dc;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .bike-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 60px 0;
+    }
+
+    .menu-btn {
+        display: block;
+        color: var(--dark);
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 17px;
+        box-shadow: 0 10px 20px rgba(0,0,0,.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero-content,
+    .dealer-box {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero-image,
+    .dealer-image {
+        aspect-ratio: 3 / 2;
+    }
+
+    .showroom-grid,
+    .service-grid,
+    .blue-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .dealer-content h2 {
+        font-size: 27px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.hero-section {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
+        url("a_cinematic_high_resolution_wide_landscape_scene.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 600px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .bike-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dealer-box {
+        padding: 18px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            SK <span> BIKERS</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#showrooms">Showrooms</a></li>
+            <li><a href="#dealers">Dealers</a></li>
+            <li><a href="#bikes">Bikes</a></li>
+            <li><a href="#prices">Prices</a></li>
+            <li><a href="#service">Service</a></li>
+            <li><a href="#blue-square">Blue Square</a></li>
+            <li><a href="#showrooms" class="nav-cta">Find Showroom</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="container hero-content">
+
+        <div>
+            <span class="hero-tag">EXPLORE YAMAHA IN CHENNAI</span>
+
+            <h1>Find the Right Yamaha Showroom in Chennai</h1>
+
+            <p>
+                Looking for a Yamaha bike or scooter in Chennai?
+                Explore showroom information, dealer details, popular
+                models, price guidance and service centre information
+                to plan your next two-wheeler purchase.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#showrooms" class="btn btn-primary">
+                    Explore Showrooms
+                </a>
+
+                <a href="#bikes" class="btn btn-outline">
+                    Explore Yamaha Bikes
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="R1.jpeg" alt="Yamaha R1 motorcycle on a race track">
+        </div>
+
+    </div>
+</section>
+
+<!-- QUICK INFORMATION -->
+
+<div class="info-strip">
+    <div class="container info-grid">
+
+        <div class="info-item">
+            <strong>Showroom Information</strong>
+            <small>Explore dealer locations</small>
+        </div>
+
+        <div class="info-item">
+            <strong>Bike & Scooter Models</strong>
+            <small>Discover Yamaha two-wheelers</small>
+        </div>
+
+        <div class="info-item">
+            <strong>Service Information</strong>
+            <small>Find service support</small>
+        </div>
+
+    </div>
+</div>
+
+<!-- SHOWROOMS -->
+
+<section id="showrooms">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Find a showroom</span>
+            <h2>Yamaha Showrooms in Chennai</h2>
+            <p>
+                Finding a nearby showroom makes it easier to explore
+                Yamaha motorcycles and scooters. Visit a dealer to check
+                model availability, enquire about test rides and
+                understand the purchase process.
+            </p>
+        </div>
+
+        <div class="showroom-grid">
+
+            <div class="card">
+                <div class="card-icon">📍</div>
+                <h3>Explore Local Showrooms</h3>
+                <p>
+                    Search for Yamaha showroom information across
+                    Chennai and choose a location that is convenient
+                    for your visit.
+                </p>
+                <a href="#dealers" class="text-link">Explore Dealers →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏍️</div>
+                <h3>Check Model Availability</h3>
+                <p>
+                    Contact a showroom to ask about your preferred
+                    Yamaha bike or scooter, available colours and
+                    test ride options.
+                </p>
+                <a href="#bikes" class="text-link">View Models →</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🗓️</div>
+                <h3>Plan Your Visit</h3>
+                <p>
+                    Check the showroom's latest address, working hours
+                    and contact details before travelling.
+                </p>
+                <a href="#dealers" class="text-link">Dealer Information →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- DEALERS -->
+
+<section class="dealer-section" id="dealers">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Dealer information</span>
+            <h2>Explore Yamaha Dealers in Chennai</h2>
+            <p>
+                Connect with a dealer to learn more about Yamaha
+                motorcycles, scooters, purchase options and
+                showroom facilities.
+            </p>
+        </div>
+
+        <div class="dealer-box">
+
+            <div class="dealer-image">
+                <img src="R1.jpeg"
+                     alt="Yamaha R1 motorcycle">
+            </div>
+
+            <div class="dealer-content">
+
+                <span class="dealer-label">FEATURED DEALER LISTING</span>
+
+                <h2>SK Bikers</h2>
+
+                <p>
+                    Explore the SK Bikers listing on this website
+                    for dealer-related information. Contact the
+                    business directly to confirm its current
+                    location, available models, test ride options
+                    and purchase details.
+                </p>
+
+                <p>
+                    Please verify the latest contact details and
+                    authorised Yamaha dealer status before visiting.
+                </p>
+
+                <a href="#showrooms" class="btn"
+                   style="background:#0866c6;color:white;">
+                    Explore Showroom Information
+                </a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BIKES -->
+
+<section id="bikes">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Explore the range</span>
+            <h2>Popular Yamaha Bikes and Scooters</h2>
+            <p>
+                Yamaha offers motorcycles and scooters for different
+                riding needs. Explore some popular model names and
+                contact a local dealer to confirm current availability.
+            </p>
+        </div>
+
+        <div class="bike-grid">
+
+            <div class="bike-card">
+                <div class="bike-symbol">🏍️</div>
+                <h3>Yamaha R15</h3>
+                <p>
+                    A sporty motorcycle range known for its
+                    racing-inspired design and riding character.
+                </p>
+                <a href="#prices" class="text-link">Price Information →</a>
+            </div>
+
+            <div class="bike-card">
+                <div class="bike-symbol">🏍️</div>
+                <h3>Yamaha MT-15</h3>
+                <p>
+                    A street-focused motorcycle with a bold design
+                    and sporty road presence.
+                </p>
+                <a href="#prices" class="text-link">Price Information →</a>
+            </div>
+
+            <div class="bike-card">
+                <div class="bike-symbol">🛵</div>
+                <h3>Yamaha RayZR 125</h3>
+                <p>
+                    A stylish scooter range suited to everyday
+                    city travel and daily commuting.
+                </p>
+                <a href="#prices" class="text-link">Price Information →</a>
+            </div>
+
+            <div class="bike-card">
+                <div class="bike-symbol">🛵</div>
+                <h3>Yamaha Fascino 125</h3>
+                <p>
+                    A scooter range with a distinctive design
+                    for riders looking for everyday convenience.
+                </p>
+                <a href="#prices" class="text-link">Price Information →</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PRICES -->
+
+<section class="price-section" id="prices">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Plan your purchase</span>
+            <h2>Yamaha Bike Prices in Chennai</h2>
+            <p>
+                Before choosing a Yamaha motorcycle or scooter,
+                understand the price details and additional costs
+                involved in purchasing a two-wheeler.
+            </p>
+        </div>
+
+        <div class="price-note">
+
+            <h3>Understand Ex-Showroom and On-Road Prices</h3>
+
+            <p>
+                The ex-showroom price is the base price of a vehicle
+                before applicable road-related charges and other
+                additional costs. The on-road price may include
+                registration, insurance and other applicable charges.
+            </p>
+
+            <p>
+                Yamaha bike prices in Chennai can vary by model,
+                variant, insurance selection and applicable charges.
+                Contact an authorised dealer for the latest
+                on-road quotation and available offers.
+            </p>
+
+            <a href="#dealers" class="text-link">
+                Contact Dealer Information →
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- SERVICE -->
+
+<section id="service">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>After-sales support</span>
+            <h2>Yamaha Service Centres in Chennai</h2>
+            <p>
+                Regular maintenance helps keep your two-wheeler
+                in good condition. Find service centre information
+                and check the available support before booking
+                your next visit.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="card">
+                <div class="card-icon">🔧</div>
+                <h3>Periodic Maintenance</h3>
+                <p>
+                    Follow the maintenance schedule recommended
+                    for your Yamaha model and check service
+                    requirements with the service team.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🛠️</div>
+                <h3>Repairs and Inspection</h3>
+                <p>
+                    Ask the service centre about vehicle inspections,
+                    repair support and the availability of genuine
+                    replacement parts.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📞</div>
+                <h3>Service Enquiries</h3>
+                <p>
+                    Confirm service timings, appointment availability
+                    and estimated costs before taking your vehicle
+                    to a service centre.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- BLUE SQUARE -->
+
+<section class="blue-square" id="blue-square">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>Premium Yamaha experience</span>
+            <h2>Yamaha Blue Square Showrooms in Chennai</h2>
+            <p>
+                Yamaha Blue Square is a premium retail experience
+                designed around the brand's motorcycle range and
+                customer experience. Customers can enquire about
+                available models and showroom facilities.
+            </p>
+        </div>
+
+        <div class="blue-grid">
+
+            <div class="blue-card">
+                <h3>Premium Showroom Experience</h3>
+                <p>
+                    Explore Yamaha motorcycles in a dedicated
+                    retail environment and learn about their
+                    features and specifications.
+                </p>
+            </div>
+
+            <div class="blue-card">
+                <h3>Explore Motorcycle Models</h3>
+                <p>
+                    Ask the showroom team about the models,
+                    variants and colour options currently
+                    available for display or purchase.
+                </p>
+            </div>
+
+            <div class="blue-card">
+                <h3>Customer Assistance</h3>
+                <p>
+                    Contact the showroom to understand test ride
+                    options, purchase assistance and other
+                    available customer services.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+    <div class="container">
+
+        <h2>Planning to Buy a Yamaha Bike in Chennai?</h2>
+
+        <p>
+            Explore showroom information, compare Yamaha models
+            and contact a dealer to take the next step.
+        </p>
+
+        <a href="#showrooms" class="btn">
+            Find Yamaha Showrooms
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+                <a href="#home" class="logo" style="color:white;">
+                    YAMAHA<span> CHENNAI</span>
+                </a>
+
+                <p>
+                    Explore Yamaha showroom information in Chennai,
+                    including dealer listings, bike models, price
+                    guidance, service centre information and
+                    Blue Square showroom details.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#showrooms">Showrooms</a>
+                <a href="#dealers">Dealers</a>
+                <a href="#bikes">Bikes and Scooters</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore More</h3>
+                <a href="#prices">Bike Prices</a>
+                <a href="#service">Service Centres</a>
+                <a href="#blue-square">Blue Square</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <span id="year"></span> Yamaha Showrooms in Chennai.
+                All rights reserved.
+            </p>
+
+            <p>
+                This website is an independent information resource
+                and is not an official Yamaha website.
+            </p>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+
+    const isOpen = navLinks.classList.contains("active");
+
+    menuBtn.setAttribute("aria-expanded", isOpen);
+    menuBtn.innerHTML = isOpen ? "&times;" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.innerHTML = "☰";
+    });
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
